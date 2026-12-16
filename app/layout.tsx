@@ -59,7 +59,7 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#050505',
+  themeColor: '#f1f3f8',
   width: 'device-width',
   initialScale: 1,
 };
@@ -68,10 +68,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" suppressHydrationWarning>
       <body className="min-h-screen font-sans antialiased text-gray-100 overflow-x-hidden transition-colors duration-300 bg-[#050505]">
-        <div className="flex min-h-screen flex-col bg-[#050505] text-white">
+        <div className="flex min-h-screen flex-col bg-[#f1f3f8] text-slate-900">
           <Navbar />
 
-          <main className="flex-1 pt-16">{children}</main>
+          <main className="flex-1 pt-[72px]">{children}</main>
           <Footer />
         </div>
       </body>

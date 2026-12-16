@@ -5,7 +5,7 @@ import { PortfolioContact } from "@/components/marketing/portfolio-contact";
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen overflow-x-clip bg-[#050505] text-white">
+    <div className="min-h-screen overflow-x-clip bg-[#f1f3f8] text-slate-900">
       <PortfolioHero />
       <PortfolioWork />
       <PortfolioAbout />

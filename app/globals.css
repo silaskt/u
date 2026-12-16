@@ -2,9 +2,9 @@
 @import "tw-animate-css";
 
 :root {
-  color-scheme: dark;
-  background-color: #050505;
-  color: #f5f5f5;
+  color-scheme: light;
+  background-color: #f1f3f8;
+  color: #111827;
 }
 
 html {
@@ -13,8 +13,8 @@ html {
 
 body {
   margin: 0;
-  background: #050505;
-  color: #f5f5f5;
+  background: #f1f3f8;
+  color: #111827;
   font-family:
     Arial,
     Helvetica,
@@ -22,8 +22,8 @@ body {
 }
 
 ::selection {
-  background: rgba(103, 232, 249, 0.25);
-  color: white;
+  background: rgba(21, 58, 89, 0.18);
+  color: #0f172a;
 }
 
 * {
@@ -70,10 +70,10 @@ a {
   .contact-input {
     display: block;
     width: 100%;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid #d5dbe5;
+    background: rgba(255, 255, 255, 0.8);
     padding: 0.875rem 1rem;
-    color: #f5f5f5;
+    color: #1e293b;
     font-size: 0.875rem;
     line-height: 1.5rem;
     outline: none;
@@ -81,16 +81,16 @@ a {
   }
 
   .contact-input::placeholder {
-    color: rgba(255, 255, 255, 0.22);
+    color: #94a3b8;
   }
 
   .contact-input:focus {
-    border-color: rgba(103, 232, 249, 0.5);
-    background: rgba(255, 255, 255, 0.045);
+    border-color: rgba(21, 58, 89, 0.55);
+    background: #fff;
   }
 
   select.contact-input {
-    color-scheme: dark;
+    color-scheme: light;
   }
 }
 

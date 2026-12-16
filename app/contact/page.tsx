@@ -74,12 +74,12 @@ export default function ContactPage() {
   }
 
   return (
-    <main className="relative min-h-screen overflow-hidden bg-[#050505] text-white">
-      <div className="pointer-events-none absolute -left-32 top-20 h-[420px] w-[420px] rounded-full bg-cyan-400/[0.035] blur-[120px]" />
+    <main className="relative min-h-screen overflow-hidden bg-[#f1f3f8] text-slate-900">
+      <div className="pointer-events-none absolute -left-32 top-20 h-[420px] w-[420px] rounded-full bg-cyan-700/[0.045] blur-[120px]" />
       <div className="relative mx-auto max-w-[1160px] px-5 pb-24 pt-28 sm:px-8 sm:pt-36 lg:px-10">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.14em] text-white/40 transition-colors hover:text-cyan-200"
+          className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.14em] text-slate-500 transition-colors hover:text-[#153a59]"
         >
           <ArrowLeft size={14} />
           Back to portfolio
@@ -92,25 +92,25 @@ export default function ContactPage() {
           className="mt-12 grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20"
         >
           <div>
-            <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-cyan-300/70">
+            <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#153a59]/75">
               Get in touch
             </p>
             <h1 className="mt-5 text-[clamp(3rem,7vw,6rem)] font-medium leading-[0.9] tracking-[-0.075em]">
               Let’s start
               <br />
-              <span className="text-white/40">a conversation.</span>
+              <span className="text-slate-400">a conversation.</span>
             </h1>
-            <p className="mt-6 max-w-md text-base leading-7 text-white/45">
+            <p className="mt-6 max-w-md text-base leading-7 text-slate-600">
               Share a little about yourself and what you have in mind. Your
               message will be sent directly to my inbox.
             </p>
 
-            <div className="mt-10 space-y-4 border-t border-white/[0.08] pt-6">
+            <div className="mt-10 space-y-4 border-t border-slate-200 pt-6">
               <a
                 href="mailto:9shila@gmail.com"
-                className="group flex items-center gap-4 text-sm text-white/65 transition-colors hover:text-cyan-200"
+                className="group flex items-center gap-4 text-sm text-slate-700 transition-colors hover:text-[#153a59]"
               >
-                <span className="flex h-10 w-10 items-center justify-center border border-white/10 bg-white/[0.03] text-cyan-300">
+                <span                 className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-[#153a59]">
                   <Mail size={16} />
                 </span>
                 <span>9shila@gmail.com</span>
@@ -119,8 +119,8 @@ export default function ContactPage() {
                   className="ml-auto opacity-0 transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:opacity-100"
                 />
               </a>
-              <div className="flex items-center gap-4 text-sm text-white/45">
-                <span className="flex h-10 w-10 items-center justify-center border border-white/10 bg-white/[0.03] text-cyan-300">
+              <div className="flex items-center gap-4 text-sm text-slate-500">
+                <span className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-[#153a59]">
                   <MapPin size={16} />
                 </span>
                 Benue, Nigeria
@@ -130,7 +130,7 @@ export default function ContactPage() {
 
           <form
             onSubmit={handleSubmit}
-            className="border border-white/[0.08] bg-white/[0.02] p-6 sm:p-9"
+            className="border border-slate-200 bg-white/70 p-6 shadow-[0_12px_36px_rgba(15,23,42,0.04)] sm:p-9"
           >
             <div className="grid gap-5 sm:grid-cols-2">
               <Field label="Your name" required>
@@ -266,7 +266,7 @@ function Field({
   return (
     <label className={`block space-y-2 text-[10px] font-medium uppercase tracking-[0.14em] text-white/45 ${className}`}>
       {label}
-      {required && <span className="ml-1 text-cyan-300">*</span>}
+      {required && <span className="ml-1 text-[#153a59]">*</span>}
       {children}
     </label>
   );

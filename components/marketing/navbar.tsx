@@ -6,10 +6,12 @@ import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 const navigation = [
-  { label: "Work", href: "/#work" },
+  { label: "Home", href: "/#home" },
   { label: "About", href: "/#about" },
+  { label: "Journey", href: "/#experience" },
   { label: "Skills", href: "/#skills" },
-  { label: "Experience", href: "/#experience" },
+  { label: "Projects", href: "/#work" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function Navbar() {
@@ -42,34 +44,30 @@ export function Navbar() {
     <>
       <header
         className={[
-          "fixed inset-x-0 top-0 z-50 transition-all duration-500",
+          "fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 transition-all duration-500",
           scrolled
-            ? "border-b border-white/[0.08] bg-[#050505]/75 backdrop-blur-2xl"
-            : "bg-transparent",
+            ? "bg-[#f8f9fc]/95 shadow-[0_8px_24px_rgba(15,23,42,0.04)] backdrop-blur-2xl"
+            : "bg-[#f8f9fc]/90 backdrop-blur-xl",
         ].join(" ")}
       >
         <div
           className={[
-            "mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-5 transition-all duration-500 sm:px-8 lg:px-10",
-            scrolled ? "h-[64px]" : "h-[76px]",
+            "mx-auto flex h-[72px] max-w-[1440px] items-center justify-between gap-5 px-5 transition-all duration-500 sm:px-8 lg:h-[78px] lg:px-10",
+            scrolled ? "lg:h-[68px]" : "",
           ].join(" ")}
         >
           <Link
             href="/"
             aria-label="Silas home"
-            className="group flex items-center gap-3"
+            className="group flex shrink-0 items-center gap-2"
           >
-            <div className="flex h-9 w-9 items-center justify-center border border-cyan-300/25 bg-cyan-300/[0.06] text-xs font-semibold tracking-[-0.05em] text-cyan-100 transition-all duration-300 group-hover:border-cyan-200/50 group-hover:bg-cyan-300/10">
-              S
-            </div>
-
-            <span className="text-sm font-semibold tracking-[0.12em]">
-              SILAS
+            <span className="text-[20px] font-extrabold tracking-[-0.075em] text-slate-950 sm:text-[22px]">
+              Silas
             </span>
           </Link>
 
           {/* Desktop navigation */}
-          <nav className="hidden items-center gap-8 md:flex">
+          <nav className="hidden items-center gap-1 rounded-full border border-slate-200/80 bg-slate-900/[0.035] p-1.5 xl:flex">
             {navigation.map((item) => (
               <NavLink key={item.href} href={item.href}>
                 {item.label}
@@ -78,18 +76,9 @@ export function Navbar() {
 
             <Link
               href="/contact"
-              className="
-                group ml-2 inline-flex items-center gap-2
-                border border-white/15
-                bg-white/[0.05]
-                px-4 py-2.5
-                text-sm font-medium
-                transition-all duration-300
-                hover:border-white/30
-                hover:bg-white/10
-              "
+              className="group ml-2 inline-flex items-center gap-2 rounded-full bg-black px-6 py-3 text-xs font-semibold uppercase tracking-[0.12em] text-white shadow-[0_5px_12px_rgba(15,23,42,0.12)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#153a59]"
             >
-              Let’s talk
+              Hire me
               <ArrowUpRight
                 size={15}
                 className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
@@ -105,9 +94,9 @@ export function Navbar() {
             onClick={() => setMobileOpen((value) => !value)}
             className="
               flex h-10 w-10 items-center justify-center
-              border border-white/10
-              bg-white/[0.04]
-              md:hidden
+              rounded-full border border-slate-200
+              bg-white text-slate-700 shadow-sm
+              xl:hidden
             "
           >
             {mobileOpen ? <X size={19} /> : <Menu size={19} />}
@@ -122,7 +111,7 @@ export function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-40 bg-[#050505] md:hidden"
+            className="fixed inset-0 z-40 bg-[#f1f3f8] xl:hidden"
           >
             <div className="flex h-full flex-col px-6 pb-8 pt-32">
               <nav className="flex flex-col">
@@ -141,9 +130,9 @@ export function Navbar() {
                       onClick={() => setMobileOpen(false)}
                       className="
                         flex items-center justify-between
-                        border-b border-white/[0.08]
+                        border-b border-slate-200
                         py-5
-                        text-3xl font-medium
+                        text-3xl font-medium text-slate-900
                         tracking-[-0.04em]
                       "
                     >
@@ -160,13 +149,12 @@ export function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className="
                     flex w-full items-center justify-between
-                    border border-white/15
-                    bg-white/[0.05]
+                    rounded-full bg-black
                     px-5 py-4
-                    text-sm font-medium
+                    text-sm font-medium text-white
                   "
                 >
-                  Let’s talk
+                  Hire me
                   <ArrowUpRight size={17} />
                 </Link>
               </div>
@@ -189,9 +177,9 @@ function NavLink({
     <Link
       href={href}
       className="
-        group relative text-sm text-white/60
+        group relative rounded-full px-3 py-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-slate-600
         transition-colors duration-300
-        hover:text-white
+        hover:bg-white hover:text-slate-950
       "
     >
       {children}
@@ -200,7 +188,7 @@ function NavLink({
         className="
           absolute -bottom-1 left-0 h-px w-full
           origin-left scale-x-0
-          bg-white
+          bg-[#153a59]
           transition-transform duration-300
           group-hover:scale-x-100
         "

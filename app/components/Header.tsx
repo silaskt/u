@@ -79,10 +79,10 @@ export default function Header() {
               {session && (
                 <div className="flex items-center gap-4">
                   <div className="flex items-center gap-3 pl-4 border-l border-slate-800">
-                    {session.user?.image ? (
+                    {session?.user?.image ? (
                       <img
-                        src={session.user.image}
-                        alt={session.user.name || 'User'}
+                        src={session?.user?.image}
+                        alt={session?.user?.name || 'User'}
                         className="w-8 h-8 rounded-full ring-2 ring-slate-800"
                       />
                     ) : (
@@ -91,7 +91,7 @@ export default function Header() {
                       </div>
                     )}
                     <span className="text-sm font-medium text-slate-200">
-                      {session.user?.name || 'User'}
+                      {session?.user?.name || 'User'}
                     </span>
                   </div>
                   <button
@@ -174,9 +174,9 @@ export default function Header() {
                 {session && (
                   <div className="space-y-4">
                     <div className="flex items-center gap-4 px-4">
-                      {session.user?.image ? (
+                      {session?.user?.image ? (
                         <img
-                          src={session.user.image}
+                          src={session?.user?.image}
                           alt=""
                           className="w-10 h-10 rounded-full ring-2 ring-slate-800"
                         />
@@ -186,8 +186,8 @@ export default function Header() {
                         </div>
                       )}
                       <div>
-                        <div className="font-medium text-white">{session.user?.name || 'User'}</div>
-                        <div className="text-xs text-slate-500">{session.user?.email}</div>
+                        <div className="font-medium text-white">{session?.user?.name || 'User'}</div>
+                        <div className="text-xs text-slate-500">{session?.user?.email}</div>
                       </div>
                     </div>
                     <button

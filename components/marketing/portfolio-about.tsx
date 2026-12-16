@@ -75,7 +75,7 @@ export function PortfolioAbout() {
           transition={{ duration: 0.65, ease: "easeOut" }}
           className="grid gap-8 lg:grid-cols-[0.4fr_1fr]"
         >
-          <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-cyan-300/70">
+          <p className="text-[10px] font-medium uppercase tracking-[0.2em] text-[#153a59]/75">
             02 / A little about me
           </p>
           <div>
@@ -143,7 +143,7 @@ export function PortfolioAbout() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="relative border-b border-slate-200 py-6 pl-6 first:pt-0"
                 >
-                  <span className="absolute -left-[4px] top-2 h-2 w-2 rounded-full bg-cyan-300 shadow-[0_0_12px_rgba(103,232,249,0.65)]" />
+                  <span className="absolute -left-[4px] top-2 h-2 w-2 rounded-full bg-[#153a59]" />
                   <p className="text-[10px] uppercase tracking-[0.14em] text-slate-400">
                     {job.period}
                   </p>

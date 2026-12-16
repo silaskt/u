@@ -67,7 +67,7 @@ export const viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="min-h-screen font-sans antialiased text-gray-100 overflow-x-hidden transition-colors duration-300 bg-[#050505]">
+      <body className="min-h-screen overflow-x-hidden bg-[#f1f3f8] font-sans antialiased text-slate-900 transition-colors duration-300">
         <div className="flex min-h-screen flex-col bg-[#f1f3f8] text-slate-900">
           <Navbar />
 

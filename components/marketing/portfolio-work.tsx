@@ -133,7 +133,7 @@ export function PortfolioWork() {
               className={[
                 "relative px-4 py-2 text-xs uppercase tracking-[0.14em] transition-colors",
                 activeCategory === category
-                  ? "text-cyan-200"
+                  ? "text-[#153a59]"
                   : "text-slate-500 hover:text-slate-950",
               ].join(" ")}
             >

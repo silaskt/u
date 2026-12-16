@@ -223,8 +223,8 @@ export default function ContactPage() {
                 className={[
                   "mt-5 border px-4 py-3 text-sm",
                   feedback.type === "success"
-                    ? "border-cyan-300/25 bg-cyan-300/[0.06] text-cyan-100"
-                    : "border-red-300/25 bg-red-300/[0.06] text-red-100",
+                    ? "border-emerald-700/20 bg-emerald-50 text-emerald-800"
+                    : "border-red-700/20 bg-red-50 text-red-800",
                 ].join(" ")}
               >
                 {feedback.message}
@@ -234,7 +234,7 @@ export default function ContactPage() {
             <button
               type="submit"
               disabled={sending}
-              className="group mt-6 inline-flex min-h-12 w-full items-center justify-center gap-3 bg-cyan-300 px-5 text-xs font-semibold uppercase tracking-[0.15em] text-black transition-colors hover:bg-white disabled:cursor-wait disabled:opacity-60"
+              className="group mt-6 inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-full bg-black px-5 text-xs font-semibold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#153a59] disabled:cursor-wait disabled:opacity-60"
             >
               {sending ? "Sending your message..." : "Send message"}
               <Send
@@ -242,7 +242,7 @@ export default function ContactPage() {
                 className="transition-transform group-hover:translate-x-1"
               />
             </button>
-            <p className="mt-4 text-center text-[11px] leading-5 text-white/30">
+            <p className="mt-4 text-center text-[11px] leading-5 text-slate-400">
               Your details are used only to respond to your message.
             </p>
           </form>
@@ -264,7 +264,7 @@ function Field({
   children: React.ReactNode;
 }) {
   return (
-    <label className={`block space-y-2 text-[10px] font-medium uppercase tracking-[0.14em] text-white/45 ${className}`}>
+    <label className={`block space-y-2 text-[10px] font-medium uppercase tracking-[0.14em] text-slate-500 ${className}`}>
       {label}
       {required && <span className="ml-1 text-[#153a59]">*</span>}
       {children}

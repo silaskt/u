@@ -21,35 +21,35 @@ const sections = [
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-[#050505] text-white">
+    <main className="min-h-screen bg-[#f1f3f8] text-slate-900">
       <div className="mx-auto max-w-3xl px-5 pb-24 pt-28 sm:px-8 sm:pt-36">
         <Link
           href="/"
-          className="text-xs uppercase tracking-[0.14em] text-white/40 transition-colors hover:text-cyan-200"
+          className="text-xs uppercase tracking-[0.14em] text-slate-500 transition-colors hover:text-[#153a59]"
         >
           ← Back to portfolio
         </Link>
-        <p className="mt-12 text-[10px] font-medium uppercase tracking-[0.2em] text-cyan-300/70">
+        <p className="mt-12 text-[10px] font-medium uppercase tracking-[0.2em] text-[#153a59]/75">
           Privacy
         </p>
         <h1 className="mt-4 text-5xl font-medium tracking-[-0.06em] sm:text-6xl">
-          Your message, <span className="text-white/40">your information.</span>
+          Your message, <span className="text-slate-400">your information.</span>
         </h1>
-        <p className="mt-5 text-sm leading-7 text-white/45">
+        <p         className="mt-5 text-sm leading-7 text-slate-600">
           This notice explains how information submitted through this portfolio
           is handled.
         </p>
 
-        <div className="mt-12 border-t border-white/[0.08]">
+        <div className="mt-12 border-t border-slate-200">
           {sections.map((section) => (
             <section
               key={section.title}
-              className="border-b border-white/[0.08] py-7"
+              className="border-b border-slate-200 py-7"
             >
-              <h2 className="text-lg font-medium text-white/85">
+              <h2 className="text-lg font-medium text-slate-900">
                 {section.title}
               </h2>
-              <p className="mt-3 text-sm leading-7 text-white/45">
+              <p className="mt-3 text-sm leading-7 text-slate-600">
                 {section.body}
               </p>
             </section>

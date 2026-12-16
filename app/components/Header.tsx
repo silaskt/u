@@ -81,7 +81,7 @@ export default function Header() {
                   <div className="flex items-center gap-3 pl-4 border-l border-slate-800">
                     {session?.user?.image ? (
                       <img
-                        src={session?.user?.image}
+                        src={session?.user?.image || undefined}
                         alt={session?.user?.name || 'User'}
                         className="w-8 h-8 rounded-full ring-2 ring-slate-800"
                       />
@@ -176,7 +176,7 @@ export default function Header() {
                     <div className="flex items-center gap-4 px-4">
                       {session?.user?.image ? (
                         <img
-                          src={session?.user?.image}
+                          src={session?.user?.image || undefined}
                           alt=""
                           className="w-10 h-10 rounded-full ring-2 ring-slate-800"
                         />

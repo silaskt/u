@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import { ArrowUpRight, BriefcaseBusiness, Code2, GraduationCap } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 
 const skills = [
   {
@@ -212,7 +213,7 @@ function SectionLabel({
   icon: Icon,
   label,
 }: {
-  icon: React.ComponentType<{ size?: number; strokeWidth?: number }>;
+  icon: LucideIcon;
   label: string;
 }) {
   return (

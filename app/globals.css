@@ -1,0 +1,124 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  color-scheme: dark;
+  background-color: #050505;
+  color: #f5f5f5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050505;
+  color: #f5f5f5;
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+::selection {
+  background: rgba(103, 232, 249, 0.25);
+  color: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.text-neon {
+  text-shadow: 0 2px 10px rgba(99, 102, 241, 0.12);
+}
+
+@layer components {
+  .headline-underline {
+    background: linear-gradient(90deg, #6366f1 0%, #06b6d4 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .contact-input {
+    display: block;
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.875rem 1rem;
+    color: #f5f5f5;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    outline: none;
+    transition: border-color 200ms ease, background-color 200ms ease;
+  }
+
+  .contact-input::placeholder {
+    color: rgba(255, 255, 255, 0.22);
+  }
+
+  .contact-input:focus {
+    border-color: rgba(103, 232, 249, 0.5);
+    background: rgba(255, 255, 255, 0.045);
+  }
+
+  select.contact-input {
+    color-scheme: dark;
+  }
+}
+
+/* Standard CSS Marquee Animation */
+@keyframes banner-scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes banner-scroll-right {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-banner-scroll-left {
+  animation: banner-scroll-left 25s linear infinite;
+}
+
+.animate-banner-scroll-right {
+  animation: banner-scroll-right 25s linear infinite;
+}

@@ -144,7 +144,12 @@ export function PortfolioAbout() {
                   transition={{ duration: 0.5, delay: index * 0.1 }}
                   className="relative border-b border-slate-200 py-6 pl-6 first:pt-0"
                 >
-                  <span className="absolute -left-[4px] top-2 h-2 w-2 rounded-full bg-[#153a59]" />
+                  <span
+                    aria-hidden="true"
+                    className="absolute -left-[7px] top-1/2 flex h-3.5 w-3.5 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#153a59] bg-[#f1f3f8]"
+                  >
+                    <span className="h-1 w-1 rounded-full bg-[#153a59]" />
+                  </span>
                   <p className="text-[10px] uppercase tracking-[0.14em] text-slate-400">
                     {job.period}
                   </p>
@@ -170,7 +175,7 @@ export function PortfolioAbout() {
 
           <div id="education" className="scroll-mt-28">
             <SectionLabel icon={GraduationCap} label="Education & certifications" />
-            <div className="mt-7 border-t border-slate-200">
+            <div className="mt-7 border-l border-slate-200">
               {education.map((item, index) => (
                 <motion.article
                   key={item.name}
@@ -178,8 +183,14 @@ export function PortfolioAbout() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.25 }}
                   transition={{ duration: 0.45, delay: index * 0.07 }}
-                  className="flex items-start justify-between gap-5 border-b border-slate-200 py-5"
+                  className="relative flex items-start justify-between gap-5 border-b border-slate-200 py-5 pl-6"
                 >
+                  <span
+                    aria-hidden="true"
+                    className="absolute -left-[7px] top-1/2 flex h-3.5 w-3.5 -translate-y-1/2 items-center justify-center rounded-full border-2 border-[#153a59] bg-[#f1f3f8]"
+                  >
+                    <span className="h-1 w-1 rounded-full bg-[#153a59]" />
+                  </span>
                   <div>
                     <h3 className="text-sm font-medium text-slate-900">{item.name}</h3>
                     <p className="mt-1.5 text-sm leading-6 text-slate-600">

@@ -2,18 +2,23 @@ import { GoogleGenerativeAI, TaskType } from '@google/generative-ai'
 import dotenv from 'dotenv'
 dotenv.config()
 
-const API_KEY = process.env.GOOGLE_API_KEY || process.env.GEMINI_API_KEY
-if (!API_KEY) throw new Error('GOOGLE_API_KEY or GEMINI_API_KEY is required in env')
-
 const MODEL_NAME = process.env.GEMINI_EMBED_MODEL || 'text-embedding-004'
-const genAI = new GoogleGenerativeAI(API_KEY)
-const model = genAI.getGenerativeModel({ model: MODEL_NAME })
+
+function getEmbeddingModel() {
+    const apiKey = process.env.GOOGLE_API_KEY || process.env.GEMINI_API_KEY
+    if (!apiKey) {
+        throw new Error('GOOGLE_API_KEY or GEMINI_API_KEY is required to generate embeddings')
+    }
+
+    return new GoogleGenerativeAI(apiKey).getGenerativeModel({ model: MODEL_NAME })
+}
 
 
 export async function embedTexts(texts: string[]): Promise<number[][]> {
     if (!Array.isArray(texts)) throw new TypeError('texts must be an array of strings')
     if (texts.length === 0) return []
 
+    const model = getEmbeddingModel()
     const results: number[][] = []
 
     // Sequential for now to avoid complexity, or Promise.all if needed

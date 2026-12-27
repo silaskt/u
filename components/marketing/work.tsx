@@ -33,7 +33,7 @@ const PROJECTS: WorkProject[] = [
       "Automated follow-up scheduling",
       "Real-time analytics telemetry"
     ],
-    imageBg: "from-cyan-900/40 via-slate-900 to-black"
+    imageBg: "from-cyan-900/40 via-slate-900 to-black" 
   },
   {
     id: "p2",

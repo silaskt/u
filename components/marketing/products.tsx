@@ -25,7 +25,7 @@ const PRODUCTS: ProductItem[] = [
     badge: "MICRO-SAAS",
     tagline: "Autonomous CRM & Pipeline Automation",
     description: "Plug-and-play contact tracking engine featuring real-time webhook triggers, automated segment tagging, and lead attribution analytics.",
-    icon: Terminal,
+    icon: Terminal, 
     metric: "< 15ms",
     metricLabel: "Webhook Delivery",
     features: [

@@ -11,7 +11,7 @@ const skills = [
   },
   {
     label: "Backend",
-    items: ["Node.js", "Express", "PHP", "Laravel", "Java", "Spring Boot"],
+    items: ["Node.js", "Nest.js", "Express", "PHP", "Laravel", "Java", "Spring Boot"],
   },
   {
     label: "Data & tools",

@@ -7,7 +7,7 @@ import { ArrowUpRight, ExternalLink } from "lucide-react";
 
 type Project = {
   title: string;
-  category: "Web Apps" | "SaaS" | "E-Commerce";
+  category: "Web Apps" | "SaaS" ;
   description: string;
   image: string;
   imageAlt: string;
@@ -17,74 +17,40 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "Smart CRM",
-    category: "SaaS",
-    description:
-      "A clear, fast workspace for organizing contacts, tracking leads, and keeping a growing pipeline moving.",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=85",
-    imageAlt: "Analytics dashboard on a laptop screen",
-    url: "https://demo-crm.allpilar.xyz/",
-    stack: ["Next.js", "Firebase", "Tailwind CSS"],
-  },
-  {
-    title: "Resume Builder",
-    category: "Web Apps",
-    description:
-      "An approachable resume editor with a live preview and polished, ready-to-share document exports.",
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=85",
-    imageAlt: "Designer reviewing documents and notes at a desk",
-    url: "https://demo-resume.allpilar.xyz/",
-    stack: ["Next.js", "TypeScript", "Nodemailer"],
-  },
-  {
-    title: "E-commerce Store",
-    category: "E-Commerce",
-    description:
-      "A responsive storefront experience for browsing products, discovering details, and moving smoothly toward checkout.",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85",
-    imageAlt: "Customer making a contactless payment at a checkout",
-    url: "https://demo-ecom.allpilar.xyz/",
-    stack: ["Next.js", "TypeScript", "MongoDB"],
-  },
-  {
-    title: "Operations Dashboard",
+    title: "Swapgig",
     category: "Web Apps",
     description:
       "A focused analytics interface that brings key activity, geographic data, and operational signals together.",
     image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85",
+      "/swapgig.png",
     imageAlt: "Colorful charts on a digital analytics dashboard",
-    url: "https://demo-dash.allpilar.xyz/",
+    url: "https://swapgig.vercel.app/",
     stack: ["React", "Chart.js", "REST API"],
   },
   {
-    title: "Church Management Portal",
+    title: "Faircandidate",
     category: "SaaS",
     description:
-      "A practical management portal for member records, event attendance, contributions, and reporting.",
+      "A clear, fast workspace for pipeline moving.",
     image:
-      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85",
-    imageAlt: "Small community group gathered outdoors",
-    url: "https://demo-church.allpilar.xyz/",
-    stack: ["React", "Node.js", "MongoDB"],
+      "/faircandidate.png",
+    imageAlt: "Faircandidate Home",
+    url: "https://faircandidate.vercel.app/",
+    stack: ["Nest.js", "PostgreSQL", "Tailwind CSS"],
   },
   {
-    title: "SaaS Product Website",
+    title: " Modern Resume Builder",
     category: "Web Apps",
     description:
-      "A responsive product landing page that turns a complex software offering into a clear, accessible story.",
-    image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85",
-    imageAlt: "Bright, modern creative studio workspace",
-    url: "https://demo-one.allpilar.xyz/",
-    stack: ["Next.js", "Tailwind CSS", "Motion"],
-  },
+      "A professional, modern resume builder enhanced with AI capabilities. Build ATS-friendly resumes in minutes using smart templates, AI content suggestions, and easy import features.",
+    image: "/resume.png",
+    imageAlt: "Resume builder",
+    url: "https://demo-resume.allpilar.xyz/",
+    stack: ["TypeScript", "MongoDB", "Tailwind CSS"],
+  }
 ];
 
-const categories = ["All", "Web Apps", "SaaS", "E-Commerce"] as const;
+const categories = ["All", "Web Apps", "SaaS"] as const;
 type Category = (typeof categories)[number];
 
 export function PortfolioWork() {

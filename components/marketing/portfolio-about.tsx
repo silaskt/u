@@ -49,7 +49,7 @@ const education = [
     year: "2021 — 2023",
   },
     {
-    name: "Benue State Polytechnic, Ugbokolo",
+    name: "Benue State Polytechnic, Ugbokolo II",
     award: "Higher National Diploma in Telecom. Tech. Engineering",
     year: "2024 — 2023",
   },

@@ -20,12 +20,12 @@ export interface WorkProject {
 const PROJECTS: WorkProject[] = [
   {
     id: "p1",
-    title: "Smart CRM & Lead Intelligence",
-    category: "SaaS",
+    title: "Swapgig",
+    category: "Web Apps",
     description: "Enterprise contact management, multi-stage pipelines, automated tagging, and real-time deal tracking.",
     fullDetails: "Built for high-velocity teams, Smart CRM provides automated contact tagging, custom lead scoring, integration webhooks, and analytics dashboards to streamline revenue operations.",
-    demoUrl: "https://demo-crm.allpilar.xyz/",
-    tags: ["Next.js", "MongoDB", "Tailwind CSS", "Webhooks"],
+    demoUrl: "https://swapgig.vercel.app/",
+    tags: ["Next.js", "Supabase", "Tailwind CSS", "Paystack"],
     metrics: "40% faster deal closing",
     highlights: [
       "Custom contact pipeline columns",
@@ -33,10 +33,27 @@ const PROJECTS: WorkProject[] = [
       "Automated follow-up scheduling",
       "Real-time analytics telemetry"
     ],
-    imageBg: "from-cyan-900/40 via-slate-900 to-black" 
+    imageBg: "swapgig.png" 
+  },
+   {
+    id: "p2",
+    title: "Faircandidate",
+    category: "SaaS",
+    description: "High-conversion product marketing page with dynamic feature grids, customer quotes, and interactive CTAs.",
+    fullDetails: "Lightweight, SEO-focused landing template designed for rapid SaaS deployment with built-in dark mode aesthetics and accessible interactive elements.",
+    demoUrl: "https://faircandidate.vercel.app/",
+    tags: ["Nest.js", "PostgreSQL", "SEO"],
+    metrics: "100/100 Lighthouse Performance",
+    highlights: [
+      "Semantically optimized HTML5 build",
+      "Dynamic interactive pricing table",
+      "Sub-second page loading speed",
+      "Responsive fluid typography"
+    ],
+    imageBg: "faircandidate.png"
   },
   {
-    id: "p2",
+    id: "p3",
     title: "Church Management & Payment Portal",
     category: "Management",
     description: "Hierarchical user role system, automated member tracking, recurring contributions, and financial reporting.",
@@ -53,7 +70,7 @@ const PROJECTS: WorkProject[] = [
     imageBg: "from-blue-900/40 via-slate-900 to-black"
   },
   {
-    id: "p3",
+    id: "p4",
     title: "Modern Interactive Resume Builder",
     category: "Web Apps",
     description: "Real-time document previewer, customizable typography schemes, dynamic section ordering, and PDF generation.",
@@ -70,7 +87,7 @@ const PROJECTS: WorkProject[] = [
     imageBg: "from-purple-900/40 via-slate-900 to-black"
   },
   {
-    id: "p4",
+    id: "p5",
     title: "Enterprise E-Commerce Scaffold",
     category: "E-Commerce",
     description: "High-performance store interface for hardware and tech products with stock indexing and instant search.",
@@ -87,7 +104,7 @@ const PROJECTS: WorkProject[] = [
     imageBg: "from-emerald-900/40 via-slate-900 to-black"
   },
   {
-    id: "p5",
+    id: "p6",
     title: "Analytical Operations Dashboard UI",
     category: "Web Apps",
     description: "Dark-mode data visualization suite featuring real-time charts, geographical heatmaps, and system logs.",
@@ -102,23 +119,6 @@ const PROJECTS: WorkProject[] = [
       "Configurable widget grids"
     ],
     imageBg: "from-indigo-900/40 via-slate-900 to-black"
-  },
-  {
-    id: "p6",
-    title: "AllPilar Core SaaS Landing Architecture",
-    category: "SaaS",
-    description: "High-conversion product marketing page with dynamic feature grids, customer quotes, and interactive CTAs.",
-    fullDetails: "Lightweight, SEO-focused landing template designed for rapid SaaS deployment with built-in dark mode aesthetics and accessible interactive elements.",
-    demoUrl: "https://demo-one.allpilar.xyz/",
-    tags: ["Next.js", "Tailwind CSS", "Framer Motion", "SEO"],
-    metrics: "100/100 Lighthouse Performance",
-    highlights: [
-      "Semantically optimized HTML5 build",
-      "Dynamic interactive pricing table",
-      "Sub-second page loading speed",
-      "Responsive fluid typography"
-    ],
-    imageBg: "from-teal-900/40 via-slate-900 to-black"
   }
 ];
 

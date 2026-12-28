@@ -46,7 +46,7 @@ export function Footer() {
         </a>
       </div>
       <div className="border-t border-slate-200 px-5 py-4 text-center text-[10px] tracking-wide text-slate-400 sm:px-8 lg:px-10">
-        © {new Date().getFullYear()} Silas. All rights reserved.
+        © {new Date().getFullYear()} Silas.
       </div>
     </footer>
   );

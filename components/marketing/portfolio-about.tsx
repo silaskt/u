@@ -48,6 +48,11 @@ const education = [
     award: "National Diploma in Computer Engineering",
     year: "2021 — 2023",
   },
+    {
+    name: "Benue State Polytechnic, Ugbokolo",
+    award: "Higher National Diploma in Telecom. Tech. Engineering",
+    year: "2024 — 2023",
+  },
   {
     name: "Xaltius Academy",
     award: "Software Engineering Certificate",

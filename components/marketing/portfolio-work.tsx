@@ -20,18 +20,18 @@ const projects: Project[] = [
     title: "Swapgig",
     category: "Web Apps",
     description:
-      "A focused analytics interface that brings key activity, geographic data, and operational signals together.",
+      "SwapGig connects buyers and sellers through a simple P2P marketplace with escrow protection for supported token trades..",
     image:
       "/swapgig.png",
-    imageAlt: "Colorful charts on a digital analytics dashboard",
+    imageAlt: "Swapgig Hompage",
     url: "https://swapgig.vercel.app/",
-    stack: ["React", "Chart.js", "REST API"],
+    stack: ["Nest.js", "PostgreSQL", "REST API"],
   },
   {
     title: "Faircandidate",
     category: "SaaS",
     description:
-      "A clear, fast workspace for pipeline moving.",
+      "A clear, fast workspace for Hiring and Jobs.",
     image:
       "/faircandidate.png",
     imageAlt: "Faircandidate Home",

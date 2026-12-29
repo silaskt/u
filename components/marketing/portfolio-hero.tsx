@@ -28,8 +28,8 @@ export function PortfolioHero() {
           <div className="absolute inset-0 bg-[linear-gradient(rgba(20,50,78,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(20,50,78,0.04)_1px,transparent_1px)] bg-[size:32px_32px]" />
           <div className="absolute -left-20 top-10 h-64 w-64 rounded-full bg-white/70 blur-3xl" />
           <Image
-            src="/silas-portrait.svg"
-            alt="Abstract monochrome illustration representing Silas"
+            src="/silas-portrait.jpg"
+            alt="Portrait of Silas"
             fill
             priority
             sizes="(max-width: 1024px) 90vw, 430px"

@@ -48,8 +48,8 @@ const education = [
     award: "National Diploma in Computer Engineering",
     year: "2021 — 2023",
   },
-    {
-    name: "Benue State Polytechnic, Ugbokolo II",
+  {
+    name: "Benue State Polytechnic, Ugbokolo",
     award: "Higher National Diploma in Telecom. Tech. Engineering",
     year: "2024 — 2023",
   },
@@ -183,7 +183,7 @@ export function PortfolioAbout() {
             <div className="mt-7 border-l border-slate-200">
               {education.map((item, index) => (
                 <motion.article
-                  key={item.name}
+                  key={`${item.name}-${item.award}`}
                   initial={{ opacity: 0, y: 16 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.25 }}

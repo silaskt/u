@@ -43,6 +43,11 @@ const experience = [
 ];
 
 const education = [
+   {
+    name: "Benue State Polytechnic, Ugbokolo",
+    award: "Higher National Diploma in Telecom. Tech. Engineering",
+    year: "2024 — 2026",
+  },
   {
     name: "Benue State Polytechnic, Ugbokolo",
     award: "National Diploma in Computer Engineering",
@@ -51,7 +56,7 @@ const education = [
   {
     name: "Benue State Polytechnic, Ugbokolo",
     award: "Higher National Diploma in Telecom. Tech. Engineering",
-    year: "2024 — 2023",
+    year: "2024 — 2026",
   },
   {
     name: "Xaltius Academy",

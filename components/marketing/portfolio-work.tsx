@@ -20,34 +20,32 @@ const projects: Project[] = [
     title: "Swapgig",
     category: "Web Apps",
     description:
-      "SwapGig connects buyers and sellers through a simple P2P marketplace with escrow protection for supported token trades..",
-    image:
-      "/swapgig.png",
-    imageAlt: "Swapgig Hompage",
+      "A peer-to-peer digital asset marketplace designed to simplify transactions between buyers and sellers. Features a streamlined trading experience with escrow-based transaction protection, secure trade coordination, and a structured workflow for supported digital asset exchanges.",
+    image: "/swapgig.png",
+    imageAlt: "Swapgig Homepage",
     url: "https://swapgig.vercel.app/",
     stack: ["Nest.js", "PostgreSQL", "REST API"],
   },
   {
-    title: "Faircandidate",
+    title: "FairCandidate",
     category: "SaaS",
     description:
-      "A clear, fast workspace for Hiring and Jobs.",
-    image:
-      "/faircandidate.png",
-    imageAlt: "Faircandidate Home",
+      "An AI-powered recruitment and assessment platform built to modernize hiring and candidate evaluation. Provides structured assessments, remote interview workflows, automated candidate evaluation, and assessment integrity monitoring to help organizations make more informed hiring decisions.",
+    image: "/faircandidate.png",
+    imageAlt: "FairCandidate Homepage",
     url: "https://faircandidate.vercel.app/",
     stack: ["Nest.js", "PostgreSQL", "Tailwind CSS"],
   },
   {
-    title: " Modern Resume Builder",
+    title: "Modern Resume Builder",
     category: "Web Apps",
     description:
-      "A professional, modern resume builder enhanced with AI capabilities. Build ATS-friendly resumes in minutes using smart templates, AI content suggestions, and easy import features.",
+      "An intelligent resume creation platform that helps professionals build polished, ATS-friendly resumes with ease. Combines modern resume templates, AI-assisted content generation, guided editing, and streamlined resume customization to simplify the job application process.",
     image: "/resume.png",
-    imageAlt: "Resume builder",
+    imageAlt: "Modern Resume Builder",
     url: "https://demo-resume.allpilar.xyz/",
     stack: ["TypeScript", "MongoDB", "Tailwind CSS"],
-  }
+  },
 ];
 
 const categories = ["All", "Web Apps", "SaaS"] as const;
